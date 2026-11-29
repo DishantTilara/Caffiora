@@ -1,0 +1,160 @@
+name: caffiora
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - lib/assets/images/
+
+  fonts:
+    # ==========================================
+    # CORMORANT GARAMOND
+    # ==========================================
+    - family: Cormorant Garamond
+      fonts:
+        - asset: lib/assets/fonts/CormorantGaramond-SemiBold.ttf
+          weight: 600
+
+    # ==========================================
+    # QUINTESSENTIAL
+    # ==========================================
+    - family: Quintessential
+      fonts:
+        - asset: lib/assets/fonts/Quintessential-Regular.ttf
+          weight: 400
+
+    # ==========================================
+    # POPPINS
+    # ==========================================
+    - family: Poppins
+      fonts:
+        - asset: lib/assets/fonts/Poppins-Light.ttf
+          weight: 300
+        - asset: lib/assets/fonts/Poppins-Regular.ttf
+          weight: 400
+        - asset: lib/assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: lib/assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+
+    # ==========================================
+    # PLAYFAIR DISPLAY
+    # ==========================================
+    - family: Playfair Display
+      fonts:
+        - asset: lib/assets/fonts/PlayfairDisplay-SemiBold.ttf
+          weight: 600
+        - asset: lib/assets/fonts/PlayfairDisplay-Bold.ttf
+          weight: 700
+
+    # ==========================================
+    # PONOMAR
+    # ==========================================
+    - family: Ponomar
+      fonts:
+        - asset: lib/assets/fonts/Ponomar-Regular.ttf
+          weight: 400
+
+    # ==========================================
+    # MONTSERRAT
+    # ==========================================
+    - family: Montserrat
+      fonts:
+        - asset: lib/assets/fonts/Montserrat-SemiBold.ttf
+          weight: 600
+
+    # ==========================================
+    # INTER
+    # ==========================================
+    - family: Inter
+      fonts:
+        - asset: lib/assets/fonts/Inter_18pt-Regular.ttf
+          weight: 400
+        - asset: lib/assets/fonts/Inter_18pt-Medium.ttf
+          weight: 500
+        - asset: lib/assets/fonts/Inter_18pt-SemiBold.ttf
+          weight: 600
+        - asset: lib/assets/fonts/Inter_24pt-Bold.ttf
+          weight: 700
+    # ==========================================
+    # CORMORANT SC
+    # ==========================================
+    - family: Cormorant SC
+      fonts:
+        - asset: lib/assets/fonts/CormorantSC-SemiBold.ttf
+          weight: 600
+
+    # ==========================================
+    # CORMORANT UPRIGHT
+    # ==========================================
+    - family: Cormorant Upright
+      fonts:
+        - asset: lib/assets/fonts/CormorantUpright-Medium.ttf
+          weight: 500
+
+              # ==========================================
+    # DAVID LIBRE
+    # ==========================================
+    - family: David Libre
+      fonts:
+        - asset: lib/assets/fonts/DavidLibre-Regular.ttf
+          weight: 400
+
+    # ==========================================
+    # LORA
+    # ==========================================
+    - family: Lora
+      fonts:
+        - asset: lib/assets/fonts/Lora-Medium.ttf
+          weight: 500
+
+              # ==========================================
+    # PT SANS
+    # ==========================================
+    - family: PT Sans
+      fonts:
+        - asset: lib/assets/fonts/PTSans-Regular.ttf
+          weight: 400
+
+              # ==========================================
+    # GEIST
+    # ==========================================
+    - family: Geist
+      fonts:
+        - asset: lib/assets/fonts/Geist-Regular.ttf
+          weight: 400
+
+    # ==========================================
+    # INRIA SERIF
+    # ==========================================
+    - family: Inria Serif
+      fonts:
+        - asset: lib/assets/fonts/InriaSerif-Light.ttf
+          weight: 300
+
+              # ==========================================
+    # PT SANS CAPTION
+    # ==========================================
+    - family: PT Sans Caption
+      fonts:
+        - asset: lib/assets/fonts/PTSansCaption-Regular.ttf
+          weight: 400
